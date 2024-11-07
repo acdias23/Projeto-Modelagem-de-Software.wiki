@@ -10,8 +10,8 @@
 | Atores            | Usuário Master  | 
 | Pré-condição      |  - |
 | Pós-condição      | Determinar o que cada usuário de controle poderá acessar. |
-| Fluxo Principal   | 1. Faz a autenticação no sistema. <br> 2. Libera o acesso dos usuários de controle.|
-| Fluxo Alternativo | 1. Faz a autenticação no sistema. <br> 2. Verifica a data e horário do último acesso de cada usuário de controle. |
+| Fluxo Principal   | 1. O usuário faz a autenticação no sistema. <br> 2. Seleciona o que gostaria de acessar. <br>  |
+| Fluxo Alternativo | 1.1 O usuário seleciona liberar o acesso dos usuários de controle. <br><br> 2.1 O usuário seleciona verificar a data e horário do último acesso de cada usuário de controle. |
 | Fluxo de Exceção  |  1. O usuário master recebe uma solicitação para liberar ou não o usuário de controle que tentou acessar determinada função.<br> 2. O sistema envia uma devolutiva para o usuário de controle informando se foi liberado ou não o acesso.|
 
 ## UC - 02  Chamar Elevador
