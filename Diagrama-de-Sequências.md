@@ -1,4 +1,4 @@
-##  Gerenciar Sistema
+##  Gerenciar Usuários do Sistema
 ![Diagrama de Sequência Gerenciar Sistema-Gerenciar Sistema](https://github.com/user-attachments/assets/bef83391-ac88-47b2-bfd7-c50b83cd643d)
 
 ## Chamar Elevador
