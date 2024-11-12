@@ -3,7 +3,8 @@
 
 
 ## Chamar Elevador
-![Diagrama de atividades-Chamar Elevador](https://github.com/user-attachments/assets/db6d298d-bf11-40e4-ae3b-d93bbcd33382)
+![Diagrama de atividades-Chamar Elevador (1)](https://github.com/user-attachments/assets/0bf7a58b-25dc-4aa1-aedc-38ea4e893734)
+
 
 ## Configurar Elevador
 ![Diagrama de atividades-Configurar Elevadores](https://github.com/user-attachments/assets/42588c7e-d0d7-44c6-bd5c-de774acda3d0)
